@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Castro Mouzo</title>
+        <link rel="stylesheet" type="text/css" href="castromouzo.css">
+    </head>
+    <body id="body">
+        <a href="castromouzo.html" target="_blank"><h1 class="h1">Empresa familiar Castro Mouzo e hijos</h1></a>
+        <form method="post">
+            <p class="musica">
+            <audio controls>
+                <source src="Adele - Rolling in the Deep (Official Music Video).mp3" type="audio/mpeg">
+            </audio>
+        </p>
+        <img src="manumarcos.jpg" width="100px" class="img">
+        <img src="papamarcos.jpg" width="170px" class="img">
+       <img src="castromouzosistemas.png" width="420px" class="img">
+    <p>
+        <fieldset class="leg1">
+            <legend>Datos personales</legend>
+            <label>Nombre</label><input type="text" class="input">
+            <label>Apellido1</label><input type="text" class="input">
+            <label>Apellido2</label><input type="text" class="input">
+            <label>Teléfono</label><input type="number" class="input">
+            <label>Correo</label><input type="email" class="input">
+        </fieldset>
+    </p>
+    <p>
+        <fieldset id="leg2">
+            <legend>Reserva de materiales informáticos</legend>
+        </p>
+        
+            <p>
+            <label>Tipo de materiales</label>
+        </p>
+        <p>
+            <label for="USB">USB</label><input type="checkbox" name="materiales" id="USB">
+            <label for="portátiles">Portátiles</label><input type="checkbox" name="materiales" id="portátiles">
+            <label for="ordenadores">Ordenadores</label><input type="checkbox" name="materiales" id="ordenadores">
+        </p>
+            <label class="musica">Número de ordenadores</label><input type="number" value="1" min="1" max="100" required class="input"><br>
+            <label class="musica">Número de portátiles</label><input type="number" value="1" min="1" max="100" required class="input"><br>
+            <label class="musica">Números de USB</label><input type="number" value="1" min="1" max="100" required class="input">
+            <p>
+                <p style="text-align: center;"><b>Nuestro horario es el siguiente:</b></p>
+                <table border="5" class="tabla">
+                    <tr>
+                        <th></th>
+                        <th class="th">Lunes</th>
+                        <th class="th">Martes</th>
+                        <th class="th">Miércoles</th>
+                        <th class="th">Jueves</th>
+                        <th class="th">Viernes</th>
+                        <th class="th">Sábado</th>
+                        <th class="th">Domingo</th>
+                    </tr>
+                    <tr>
+                        <td class="td1">9:00<br>11:00</td>
+                        <td class="td1">Jefe</td>
+                        <td class="td1">Manuel</td>
+                        <td class="td1">Marcos</td>
+                        <td class="td1">Marcos</td>
+                        <td class="td1">Manuel</td>
+                        <td class="td1">Jefe</td>
+                        <td class="td1">Marcos<br>Manuel<br>Jefe</td>
+                    </tr>
+                    <tr>
+                        <td class="td2">11:30<br>13:00</td>
+                        <td class="td2">Manuel</td>
+                        <td class="td2">Marcos</td>
+                        <td class="td2">Jefe</td>
+                        <td class="td2">Marcos</td>
+                        <td class="td2">Manuel</td>
+                        <td class="td2">Jefe</td>
+                        <td class="td2">Marcos<br>Manuel<br>Jefe</td>
+                    </tr>
+                    <tr>
+                        <td class="td3">15:00<br>17:30</td>
+                        <td class="td3">Marcos</td>
+                        <td class="td3">Jefe</td>
+                        <td class="td3">Marcos</td>
+                        <td class="td3">Manuel</td>
+                        <td class="td3">Jefe</td>
+                        <td class="td3">Manuel</td>
+                        <td class="td3">Marcos<br>Manuel<br>Jefe</td>
+                    </tr>
+                    <tr>
+                        <td class="td4">18:00<br>19:30</td>
+                        <td class="td4">Jefe</td>
+                        <td class="td4">Marcos</td>
+                        <td class="td4">Marcos</td>
+                        <td class="td4">Jefe</td>
+                        <td class="td4">Manuel</td>
+                        <td class="td4">Manuel</td>
+                        <td class="td4">Marcos<br>Manuel<br>Jefe</td>
+                    </tr>
+                </table>
+            </p>
+        </fieldset>
+    </p>
+    <p>
+        <fieldset class="leg1">
+            <legend>Precios</legend>
+            <p>
+            <label for="dinero">50€</label><input type="radio" name="dinero" id="50€" checked>
+            <label for="dinero">100€</label><input type="radio" name="dinero" id="100€">
+            <label for="dinero">150€</label><input type="radio" name="dinero" id="150€">
+            <label for="dinero">200€</label><input type="radio" name="dinero" id="200€">
+            <label for="dinero">250€</label><input type="radio" name="dinero" id="250€">
+            <label for="dinero">300€</label><input type="radio" name="dinero" id="300€">
+            <label for="dinero">500€</label><input type="radio" name="dinero" id="500€">
+            <label for="dinero">1000€</label><input type="radio" name="dinero" id="1000€">
+            <br>
+            <label>Comentarios</label>
+            <p>
+            <textarea></textarea></p>
+        </fieldset>
+    </p>
+            <input type="reset" value="Vaciar" class="input">
+            <input type="submit" value="Mandar" class="input">
+        </form>
+        </body>
+</html>

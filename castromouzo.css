@@ -1,0 +1,105 @@
+#body{
+    background-color: turquoise;
+}
+.img{
+   text-align: center;
+}
+.input:hover{
+    background-color: violet;
+    border: 3px solid;
+}
+.leg1:hover{
+    background-color: blue;
+}
+#leg2:hover{
+    background-color: #d4d34b;
+}
+#border:hover{
+    border-color: blue;
+    color: burlywood;
+}
+.th{
+    color: chocolate;
+    background-color: black;
+}
+#h1{
+    color: red;
+}
+#h1:hover{
+    color: #d4d34b;
+}
+#contacto:hover{
+    border-color: #d4d34b;
+    color: darkblue;
+    background-color: yellow;
+}
+.tel{
+    border-color: #c7bbd6;
+}
+.li{
+    text-align: center;
+    color: tomato;
+}
+.li:hover{
+    color: #c7bbd6;
+    background-color: #363636;
+}
+.tabla{
+    margin: 0% auto;
+}
+.td1:hover{
+    background-color: black;
+    color: blue;
+}
+.td2{
+    color: crimson;
+    background-color: #d4d34b;
+}
+.td2:hover{
+    background-color: black;
+    color: blue;
+}
+.td3{
+    color: gold;
+    background-color: blueviolet;
+}
+.td3:hover{
+    background-color: black;
+    color: blue;
+}
+.td4{
+    color: #c7bbd6;
+    background-color: darkslateblue;
+}
+.td4:hover{
+    background-color: black;
+    color: blue;
+}
+a:hover{
+    color: aqua;
+}
+a:link{
+    color: yellowgreen;
+}
+a:visited{
+    color: red;
+}
+a:active{
+    color: steelblue;
+}
+p:hover{
+    color: orange;
+    background-color: black;
+}
+.musica:hover{
+    background-color: chocolate;
+}
+.h1:hover{
+    background-color: #d4d34b;
+}
+.h1:active{
+    background-color: yellow;
+}
+.h1:visited{
+    color: aqua;
+}
